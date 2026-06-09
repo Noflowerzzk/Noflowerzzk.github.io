@@ -46,10 +46,18 @@
   src: url("/fonts/noflower/Georgia-BoldItalic.ttf") format("truetype");
 }
 
+@font-face {
+  font-family: "Noflower Cascadia Code";
+  font-style: normal;
+  font-weight: 400 700;
+  font-display: swap;
+  src: url("/fonts/noflower/CascadiaCode.ttf") format("truetype");
+}
+
 :root {
   --noflower-serif-font: "Noflower Georgia", "Georgia", "Noflower Qingke YueSong", "方正清刻本悦宋简体", "Noto Serif SC", "Songti SC", "SimSun", serif;
   --noflower-heading-font: "Noflower Georgia", "Georgia", "Noflower CuHeiSong", "方正粗黑宋简体", "Noto Serif SC", "Songti SC", "SimSun", serif;
-  --noflower-code-font: "SFMono-Regular", Consolas, "Liberation Mono", Menlo, monospace;
+  --noflower-code-font: "Noflower Cascadia Code", "Cascadia Code", "JetBrains Mono", "SFMono-Regular", "Consolas", monospace;
   --noflower-ui-font: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans SC", "Microsoft YaHei", sans-serif;
   --noflower-accent-rgb: 88 157 247;
   --noflower-accent: rgb(var(--noflower-accent-rgb));

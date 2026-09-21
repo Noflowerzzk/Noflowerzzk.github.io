@@ -58,17 +58,11 @@ Let $\boldsymbol{x}^*$ be a local minimum of (ICP). If it is a regular point or 
 
     $$
     \begin{aligned}
-    \boldsymbol{v}^T \nabla f(\boldsymbol{x}^*)
-    &=
+    \boldsymbol{v}^T \nabla f(\boldsymbol{x}^*)&=
     \boldsymbol{v}^T
-    \left(
-    - \sum_{i=1}^{k} \lambda_i^* \nabla h_i(\boldsymbol{x}^*)
-    - \sum_{j \in \boldsymbol{J}(\boldsymbol{x}^*)} \mu_j^* \nabla g_j(\boldsymbol{x}^*)
-    - \sum_{j \notin \boldsymbol{J}(\boldsymbol{x}^*)} \underbrace{\mu_j^* \nabla g_j(\boldsymbol{x}^*)}_{=\,0}
+    \left(- \sum_{i=1}^{k} \lambda_i^* \nabla h_i(\boldsymbol{x}^*)- \sum_{j \in \boldsymbol{J}(\boldsymbol{x}^*)} \mu_j^* \nabla g_j(\boldsymbol{x}^*)- \sum_{j \notin \boldsymbol{J}(\boldsymbol{x}^*)} \underbrace{\mu_j^* \nabla g_j(\boldsymbol{x}^*)}_{=\,0}
     \right)
-    \\[6pt]
-    &=
-    - \sum_{i=1}^{k} \lambda_i^*
+    \\[6pt]&=- \sum_{i=1}^{k} \lambda_i^*
     \underbrace{\boldsymbol{v}^T \nabla h_i(\boldsymbol{x}^*)}_{=\,0}
     \;-\;
     \sum_{j \in J'(\boldsymbol{x}^*)} \mu_j^*

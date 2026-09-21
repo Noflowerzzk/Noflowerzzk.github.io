@@ -56,3 +56,16 @@ Chap Code
      ![alt text](image-2.png)
 
      ![alt text](image-3.png)
+
+
+## IO and TRAP
+
+Transfer control: **Polling** (CPU keeps checking status register) and **Interrupts** (Device sends a special signal to CPU when ready)
+
+### Input from Keyboard
+
+When a character is typed, 
+
+![alt text](image-4.png)
+
+and when KBDR is read, `KBSR[15]` is set to 0 and the keyboard is enabled.

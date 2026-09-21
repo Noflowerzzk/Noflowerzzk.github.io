@@ -222,3 +222,8 @@ $$
 
 由于 ray embedding 是逐像素计算，并且同 pose context 占据绝大多数热度，这些规则纹理尤其明显。它反映的是 target/context patch 的空间和 ray 几何对应关系，不是时
 间周期。
+
+
+$$
+\sqrt[n]{n} \leq \dfrac{\sqrt{n} + \sqrt{n} + \underbrace{1 + 1 + \ldots + 1}_{n - 2 \text{个} 1}}{n}
+$$

@@ -338,6 +338,8 @@ nav:
           - 扩散过程和伊藤积分: NoflowersNotes/StochasticProcess/Diffusion/Diffusion.md
       - 计算机网络:
           - 网络分层和参考模型: NoflowersNotes/计算机网络/网络分层/网络分层.md
+      - 数理逻辑:
+          - Lec1: NoflowersNotes/数理逻辑/Lec1/Lec1.md
   - 科研:
       - 4D Generation:
           - L4GM: 论文阅读/4D生成/L4GM/L4GM.md
@@ -354,6 +356,8 @@ nav:
           - Real Time World Model: 论文阅读/WorldModel/RealTimeWorldModel/RealTimeWorldModel.md
           - Causvid: 论文阅读/WorldModel/Causvid/Causvid.md
           - 相关数据集: 论文阅读/WorldModel/Dataset_research/Dataset_research.md
+          - 时间信号的处理: 论文阅读/WorldModel/时间信号处理/时间信号处理.md
+          - "D4RT: Tracking、Flow 的发展历程": 论文阅读/WorldModel/D4RT/D4RT.md
   - 妙妙屋:
       - 跳转与介绍: snippet/links.md
 extra:

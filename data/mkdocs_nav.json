@@ -2572,6 +2572,22 @@
               "page_refs": [
                 "/docs/NoflowersNotes/StochasticProcess/ContinuousMC/ContinuousMC/"
               ]
+            },
+            {
+              "title": "鞅",
+              "href": "/docs/NoflowersNotes/StochasticProcess/Martingale/Martingale/",
+              "children": [],
+              "page_refs": [
+                "/docs/NoflowersNotes/StochasticProcess/Martingale/Martingale/"
+              ]
+            },
+            {
+              "title": "扩散过程和伊藤积分",
+              "href": "/docs/NoflowersNotes/StochasticProcess/Diffusion/Diffusion/",
+              "children": [],
+              "page_refs": [
+                "/docs/NoflowersNotes/StochasticProcess/Diffusion/Diffusion/"
+              ]
             }
           ],
           "page_refs": [
@@ -2579,7 +2595,9 @@
             "/docs/NoflowersNotes/StochasticProcess/MarkovChain/MarkovChain/",
             "/docs/NoflowersNotes/StochasticProcess/InfinitMC/InfinitMC/",
             "/docs/NoflowersNotes/StochasticProcess/PoissonProcess/PoissonProcess/",
-            "/docs/NoflowersNotes/StochasticProcess/ContinuousMC/ContinuousMC/"
+            "/docs/NoflowersNotes/StochasticProcess/ContinuousMC/ContinuousMC/",
+            "/docs/NoflowersNotes/StochasticProcess/Martingale/Martingale/",
+            "/docs/NoflowersNotes/StochasticProcess/Diffusion/Diffusion/"
           ]
         },
         {
@@ -2597,6 +2615,23 @@
           ],
           "page_refs": [
             "/docs/NoflowersNotes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/"
+          ]
+        },
+        {
+          "title": "数理逻辑",
+          "href": "",
+          "children": [
+            {
+              "title": "Lec1",
+              "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/",
+              "children": [],
+              "page_refs": [
+                "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
+              ]
+            }
+          ],
+          "page_refs": [
+            "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
           ]
         }
       ],
@@ -2655,7 +2690,10 @@
         "/docs/NoflowersNotes/StochasticProcess/InfinitMC/InfinitMC/",
         "/docs/NoflowersNotes/StochasticProcess/PoissonProcess/PoissonProcess/",
         "/docs/NoflowersNotes/StochasticProcess/ContinuousMC/ContinuousMC/",
-        "/docs/NoflowersNotes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/"
+        "/docs/NoflowersNotes/StochasticProcess/Martingale/Martingale/",
+        "/docs/NoflowersNotes/StochasticProcess/Diffusion/Diffusion/",
+        "/docs/NoflowersNotes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/",
+        "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
       ]
     },
     {
@@ -2785,13 +2823,31 @@
               "page_refs": [
                 "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Dataset_research/Dataset_research/"
               ]
+            },
+            {
+              "title": "时间信号的处理",
+              "href": "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/",
+              "children": [],
+              "page_refs": [
+                "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/"
+              ]
+            },
+            {
+              "title": "D4RT: Tracking、Flow 的发展历程",
+              "href": "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/D4RT/D4RT/",
+              "children": [],
+              "page_refs": [
+                "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/D4RT/D4RT/"
+              ]
             }
           ],
           "page_refs": [
             "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/%E7%AE%80%E4%BB%8B/%E7%AE%80%E4%BB%8B/",
             "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/RealTimeWorldModel/RealTimeWorldModel/",
             "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Causvid/Causvid/",
-            "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Dataset_research/Dataset_research/"
+            "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Dataset_research/Dataset_research/",
+            "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/",
+            "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/D4RT/D4RT/"
           ]
         }
       ],
@@ -2807,7 +2863,9 @@
         "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/%E7%AE%80%E4%BB%8B/%E7%AE%80%E4%BB%8B/",
         "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/RealTimeWorldModel/RealTimeWorldModel/",
         "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Causvid/Causvid/",
-        "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Dataset_research/Dataset_research/"
+        "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Dataset_research/Dataset_research/",
+        "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/",
+        "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/D4RT/D4RT/"
       ]
     },
     {
@@ -3714,8 +3772,20 @@
       "href": "/docs/NoflowersNotes/StochasticProcess/ContinuousMC/ContinuousMC/"
     },
     {
+      "title": "鞅",
+      "href": "/docs/NoflowersNotes/StochasticProcess/Martingale/Martingale/"
+    },
+    {
+      "title": "扩散过程和伊藤积分",
+      "href": "/docs/NoflowersNotes/StochasticProcess/Diffusion/Diffusion/"
+    },
+    {
       "title": "网络分层和参考模型",
       "href": "/docs/NoflowersNotes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/"
+    },
+    {
+      "title": "Lec1",
+      "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
     },
     {
       "title": "L4GM",
@@ -3764,6 +3834,14 @@
     {
       "title": "相关数据集",
       "href": "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/Dataset_research/Dataset_research/"
+    },
+    {
+      "title": "时间信号的处理",
+      "href": "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/%E6%97%B6%E9%97%B4%E4%BF%A1%E5%8F%B7%E5%A4%84%E7%90%86/"
+    },
+    {
+      "title": "D4RT: Tracking、Flow 的发展历程",
+      "href": "/docs/%E8%AE%BA%E6%96%87%E9%98%85%E8%AF%BB/WorldModel/D4RT/D4RT/"
     },
     {
       "title": "跳转与介绍",

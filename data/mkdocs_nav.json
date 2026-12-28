@@ -2622,16 +2622,34 @@
           "href": "",
           "children": [
             {
-              "title": "Lec1",
-              "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/",
+              "title": "Knowledge Base",
+              "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/KB/Lec1/",
               "children": [],
               "page_refs": [
-                "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
+                "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/KB/Lec1/"
+              ]
+            },
+            {
+              "title": "Horn Logics",
+              "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/HornLogics/HornLogics/",
+              "children": [],
+              "page_refs": [
+                "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/HornLogics/HornLogics/"
+              ]
+            },
+            {
+              "title": "Description Logics",
+              "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/DescriptionLogics/DescriptionLogics/",
+              "children": [],
+              "page_refs": [
+                "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/DescriptionLogics/DescriptionLogics/"
               ]
             }
           ],
           "page_refs": [
-            "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
+            "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/KB/Lec1/",
+            "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/HornLogics/HornLogics/",
+            "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/DescriptionLogics/DescriptionLogics/"
           ]
         }
       ],
@@ -2693,7 +2711,9 @@
         "/docs/NoflowersNotes/StochasticProcess/Martingale/Martingale/",
         "/docs/NoflowersNotes/StochasticProcess/Diffusion/Diffusion/",
         "/docs/NoflowersNotes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/",
-        "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
+        "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/KB/Lec1/",
+        "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/HornLogics/HornLogics/",
+        "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/DescriptionLogics/DescriptionLogics/"
       ]
     },
     {
@@ -3784,8 +3804,16 @@
       "href": "/docs/NoflowersNotes/%E8%AE%A1%E7%AE%97%E6%9C%BA%E7%BD%91%E7%BB%9C/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/%E7%BD%91%E7%BB%9C%E5%88%86%E5%B1%82/"
     },
     {
-      "title": "Lec1",
-      "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/Lec1/Lec1/"
+      "title": "Knowledge Base",
+      "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/KB/Lec1/"
+    },
+    {
+      "title": "Horn Logics",
+      "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/HornLogics/HornLogics/"
+    },
+    {
+      "title": "Description Logics",
+      "href": "/docs/NoflowersNotes/%E6%95%B0%E7%90%86%E9%80%BB%E8%BE%91/DescriptionLogics/DescriptionLogics/"
     },
     {
       "title": "L4GM",

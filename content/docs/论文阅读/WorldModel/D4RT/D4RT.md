@@ -33,5 +33,5 @@ $$
 q = (u, v, t_\mathrm{src}, t_\mathrm{tgt}, t_\mathrm{cam})
 $$
 
-其中 $u, v$ 表示
+表示在时间帧 $t_\mathrm{src}$ 中的点 $(u, v)$，想知道在相机坐标轨迹运行到 $t_\mathrm{cam}$，场景变化到 $t_\mathrm{tgt}$ 时的目标点坐标请求。
 

@@ -33,4 +33,21 @@ An interpretation $\mathcal{I}: \mathbf{PL} \to \{\text{true}, \text{false}\}$
 
 We say that **$\mathcal{I}$ is a model of $\alpha$**, written $\mathcal{I} \models \alpha$
 
+And in first order logic (**FOL**), we have domains and variables.
 
+## Knowledge Base
+
+In a **knowledge base**, we have **Data** and **Terminological Axioms**.
+
+**Data** such as $Student(Alice), Likes(Alice, Bob)$ are sentences without variables and preps, which describes the properties of objects.  
+**Terminological Axioms** such as $\forall x (Student(x) \rightarrow Person(x))$ describes general rules.
+
+By adding knowledge into a KB we gain knowledge and reduce models of the KB
+
+So how to build a correct model based on a KB?
+
+!!! remarks "FOL satisfiability is an undecidable problem."
+
+    FOL satisfiability is an undecidable problem — given any set of first order sentences $\mathcal{S}$, there is no procedure that always terminates and return true iff. $\mathcal{S}$ is satisfiable.
+
+    We can reduce the problem to the halting problem of a Turing Machine to prove that.

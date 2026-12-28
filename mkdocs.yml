@@ -339,7 +339,9 @@ nav:
       - 计算机网络:
           - 网络分层和参考模型: NoflowersNotes/计算机网络/网络分层/网络分层.md
       - 数理逻辑:
-          - Lec1: NoflowersNotes/数理逻辑/Lec1/Lec1.md
+          - Knowledge Base: NoflowersNotes/数理逻辑/KB/Lec1.md
+          - Horn Logics: NoflowersNotes/数理逻辑/HornLogics/HornLogics.md
+          - Description Logics: NoflowersNotes/数理逻辑/DescriptionLogics/DescriptionLogics.md
   - 科研:
       - 4D Generation:
           - L4GM: 论文阅读/4D生成/L4GM/L4GM.md
